@@ -1,3 +1,7 @@
 #Game Developers Journal
 
 This I will tell something of my game developer skills. I have programmed simple games constructed by two dimensional blocks. I have also used some geometry. I have done two player tank strategy game with Java in JAMK. I have also been young game programmers course in University of Jyväskylä, where i made game with game engine of university. I have do also little artificial intelligence in JAMK C++ course. I have done also mathematics calculation game in C course in JAMK. Also i have done ball game, where you collect or lose points in area. Ball game I made JAMK C# course. I also made text role playing game in another JAMK C# course. I want to program or create new game ideas. Anyway I want to do something where I am good. If i do my game development project alone, that is easy, but maybe I can be also in group.
+
+#Ideas
+
+I got idea of game where you jump your character different distances, for example 1-9 meters and so you complete and climb in levels. You also can move different directions. Same way you throw ball to goals different distances and directions. It can be two dimensional or tree dimensional. You can also control of your character speed. This idea is still very beginning.
