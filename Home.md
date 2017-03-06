@@ -10,3 +10,7 @@ I got idea of game where you jump your character different distances, for exampl
 
 15.2.2017
 I started to learn Unity3D with watching videos. I had already ideas and I guess that I experienced them work well with  Unity3D.
+6.3.2017
+I started game courses 8.30 in the school. I learn something about course, groups and practice work. There was also lecture of starting game company. 12.15 there was assignments, like game ideas and favorite game.
+
+
