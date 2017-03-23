@@ -14,4 +14,6 @@ I started to learn Unity3D with watching videos. I had already ideas and I guess
 I started game courses 8.30 in the school. I learn something about course, groups and practice work. There was also lecture of starting game company. 12.15 there was assignments, like game ideas and favorite game.
 13.3.2017 - 17.3.2017
 I was in lecture morning and evening we did our game together. Also Thursday and Friday we worked together our strategy game. We found good examples of that type game from internet.
+20.3.2017 - 24.3.2017
+I was morning lectures and in evening we did together Survival Shooter game with teacher and students. Thursday I 13.00 together my game practice work group we tried to make our game. 
 
