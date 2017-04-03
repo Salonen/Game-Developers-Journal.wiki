@@ -19,5 +19,6 @@ I was morning lectures and in evening we did together Survival Shooter game with
 27.3.2017 - 31.3.2017
 In morning I was lectures kept again by Mikko Tyni. In evening and Thursday and Friday I worked my own game board experience, which may be checkers (tammi peli). Still there is no game logic, but there is board and buttons. Chess may be interesting too.
 3.4.2017 - 
-I try to concentrate also another areas, than only my own programming. I hope i will find something useful. Juha-Matti showed me some animations. I also could do some story scenes.
+In evening lecture there was lecture of game music and game sounds by Ilari Miikkulainen.
+I try to concentrate also another areas, than only my own programming. I hope i will find something useful. Juha-Matti showed me some animations. I also could do some story scenes. There is also character objects, but I think Toni already did them.
 
