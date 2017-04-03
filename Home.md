@@ -15,5 +15,9 @@ I started game courses 8.30 in the school. I learn something about course, group
 13.3.2017 - 17.3.2017
 I was in lecture morning and evening we did our game together. Also Thursday and Friday we worked together our strategy game. We found good examples of that type game from internet.
 20.3.2017 - 24.3.2017
-I was morning lectures and in evening we did together Survival Shooter game with teacher and students. Thursday I 13.00 together my game practice work group we tried to make our game. 
+I was morning lectures and in evening we did together Survival Shooter game with teacher and students. Thursday I 13.00 together my game practice work group we tried to make our game. Friday I work with my own code.
+27.3.2017 - 31.3.2017
+In morning I was lectures kept again by Mikko Tyni. In evening and Thursday and Friday I worked my own game board experience, which may be checkers (tammi peli). Still there is no game logic, but there is board and buttons. Chess may be interesting too.
+3.4.2017 - 
+I try to concentrate also another areas, than only my own programming. I hope i will find something useful. Juha-Matti showed me some animations. I also could do some story scenes.
 
