@@ -18,7 +18,9 @@ I was in lecture morning and evening we did our game together. Also Thursday and
 I was morning lectures and in evening we did together Survival Shooter game with teacher and students. Thursday I 13.00 together my game practice work group we tried to make our game. Friday I work with my own code.
 27.3.2017 - 31.3.2017
 In morning I was lectures kept again by Mikko Tyni. In evening and Thursday and Friday I worked my own game board experience, which may be checkers (tammi peli). Still there is no game logic, but there is board and buttons. Chess may be interesting too.
-3.4.2017 - 
+3.4.2017 - 7.4.2017
 In evening lecture there was lecture of game music and game sounds by Ilari Miikkulainen.
 I try to concentrate also another areas, than only my own programming. I hope i will find something useful. Juha-Matti showed me some animations. I also could do some story scenes. There is also character objects, but I think Toni already did them. I made UML char of methods and attributes of our game. With help of teacher Paavo Nelimarkka I was adviced to do different kind of things, not only programming. I did and tested manually archer shooting code. I get rules from Toni and I finally understood them. Maybe we can use it our game, anyway it was fun and my solution code worked. Maybe Toni has also his own code for same thing.
+10.4.2017 -
+Monday we put together with Juha-Matti my shooting code to game and it worked. Tuesday i tested my shooter code and did some scenes. I also should check my shooter turning code.
 
