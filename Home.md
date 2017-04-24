@@ -21,6 +21,10 @@ In morning I was lectures kept again by Mikko Tyni. In evening and Thursday and 
 3.4.2017 - 7.4.2017
 In evening lecture there was lecture of game music and game sounds by Ilari Miikkulainen.
 I try to concentrate also another areas, than only my own programming. I hope i will find something useful. Juha-Matti showed me some animations. I also could do some story scenes. There is also character objects, but I think Toni already did them. I made UML char of methods and attributes of our game. With help of teacher Paavo Nelimarkka I was adviced to do different kind of things, not only programming. I did and tested manually archer shooting code. I get rules from Toni and I finally understood them. Maybe we can use it our game, anyway it was fun and my solution code worked. Maybe Toni has also his own code for same thing.
-10.4.2017 -
+10.4.2017 - 13.4.2017
 Monday we put together with Juha-Matti my shooting code to game and it worked. Tuesday i tested my shooter code and did some scenes. I also should check my shooter turning code.
+18.4.2017 - 21.8.2017
+I fixed my character turning code. I make different kind of code and now it works better.
+24.4.2017 -
+Project is near in end.
 
