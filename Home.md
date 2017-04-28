@@ -7,6 +7,8 @@ This I will tell something of my game developer skills. I have programmed simple
 I got idea of game where you jump your character different distances, for example 1-9 meters and so you complete and climb in levels. You also can move different directions. Same way you throw ball to goals different distances and directions. It can be two dimensional or tree dimensional. You can also control of your character speed. This idea is still very beginning.
 
 Klikkaa alla oleva linkki peli mind-mappiin.
+
+
 [peli](http://student.labranet.jamk.fi/~H8482/peli/ideas.class.violet.html)
 
 #Diary
